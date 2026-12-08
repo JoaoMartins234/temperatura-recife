@@ -1,42 +1,42 @@
 {
-  "atualizado_em": "2026-12-07T21:16:43.763925-03:00",
+  "atualizado_em": "2026-12-08T08:35:18.436118-03:00",
   "fonte": "Open-Meteo",
-  "temperatura_atual": 27.4,
-  "condicao": "Principalmente limpo",
-  "weather_code": 1,
+  "temperatura_atual": 27.6,
+  "condicao": "Garoa moderada",
+  "weather_code": 53,
   "previsao": [
     {
-      "data": "2026-12-07",
-      "temp_max": 29.8,
+      "data": "2026-12-08",
+      "temp_max": 29.1,
       "temp_min": 23.9,
       "condicao": "Pancadas de chuva leve",
       "weather_code": 80
     },
     {
-      "data": "2026-12-08",
-      "temp_max": 29.1,
-      "temp_min": 24.5,
-      "condicao": "Garoa moderada",
-      "weather_code": 53
-    },
-    {
       "data": "2026-12-09",
-      "temp_max": 29.5,
-      "temp_min": 25.4,
+      "temp_max": 29.4,
+      "temp_min": 25.7,
       "condicao": "Garoa leve",
       "weather_code": 51
     },
     {
       "data": "2026-12-10",
-      "temp_max": 29.0,
-      "temp_min": 25.3,
-      "condicao": "Garoa intensa",
-      "weather_code": 55
+      "temp_max": 29.1,
+      "temp_min": 24.8,
+      "condicao": "Garoa moderada",
+      "weather_code": 53
     },
     {
       "data": "2026-12-11",
-      "temp_max": 30.0,
-      "temp_min": 24.9,
+      "temp_max": 29.3,
+      "temp_min": 24.6,
+      "condicao": "Garoa moderada",
+      "weather_code": 53
+    },
+    {
+      "data": "2026-12-12",
+      "temp_max": 29.7,
+      "temp_min": 24.8,
       "condicao": "Garoa moderada",
       "weather_code": 53
     }
