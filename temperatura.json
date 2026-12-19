@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-18T19:36:09.704900-03:00",
+  "atualizado_em": "2026-12-18T22:52:03.533516-03:00",
   "fonte": "Open-Meteo",
-  "temperatura_atual": 27.8,
-  "condicao": "Garoa leve",
-  "weather_code": 51,
+  "temperatura_atual": 26.8,
+  "condicao": "Garoa moderada",
+  "weather_code": 53,
   "previsao": [
     {
       "data": "2026-12-18",
