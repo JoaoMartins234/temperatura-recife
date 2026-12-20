@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-19T18:51:00.636867-03:00",
+  "atualizado_em": "2026-12-19T21:24:27.114799-03:00",
   "fonte": "Open-Meteo",
-  "temperatura_atual": 27.6,
-  "condicao": "Céu limpo",
-  "weather_code": 0,
+  "temperatura_atual": 27.1,
+  "condicao": "Principalmente limpo",
+  "weather_code": 1,
   "previsao": [
     {
       "data": "2026-12-19",
