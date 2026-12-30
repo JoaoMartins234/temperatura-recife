@@ -1,44 +1,44 @@
 {
-  "atualizado_em": "2026-12-30T13:50:13.963887-03:00",
+  "atualizado_em": "2026-12-30T19:39:04.571914-03:00",
   "fonte": "Open-Meteo",
-  "temperatura_atual": 29.9,
-  "condicao": "Garoa leve",
-  "weather_code": 51,
+  "temperatura_atual": 28.2,
+  "condicao": "Parcialmente nublado",
+  "weather_code": 2,
   "previsao": [
     {
       "data": "2026-12-30",
-      "temp_max": 30.4,
+      "temp_max": 31.1,
       "temp_min": 26.4,
       "condicao": "Garoa moderada",
       "weather_code": 53
     },
     {
       "data": "2026-12-31",
-      "temp_max": 30.4,
-      "temp_min": 25.8,
+      "temp_max": 30.5,
+      "temp_min": 26.6,
       "condicao": "Garoa leve",
       "weather_code": 51
     },
     {
       "data": "2027-01-01",
-      "temp_max": 30.2,
-      "temp_min": 24.9,
-      "condicao": "Garoa moderada",
-      "weather_code": 53
+      "temp_max": 30.7,
+      "temp_min": 25.6,
+      "condicao": "Garoa leve",
+      "weather_code": 51
     },
     {
       "data": "2027-01-02",
-      "temp_max": 29.5,
-      "temp_min": 25.7,
+      "temp_max": 30.0,
+      "temp_min": 25.5,
       "condicao": "Pancadas de chuva leve",
       "weather_code": 80
     },
     {
       "data": "2027-01-03",
-      "temp_max": 29.5,
-      "temp_min": 24.8,
-      "condicao": "Garoa moderada",
-      "weather_code": 53
+      "temp_max": 29.1,
+      "temp_min": 25.2,
+      "condicao": "Garoa leve",
+      "weather_code": 51
     }
   ]
 }
